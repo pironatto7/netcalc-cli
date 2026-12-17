@@ -36,28 +36,7 @@ g++ -std=c++20 -Wall -Wextra src/main.cpp -o netcalc.exe
 
 ## Example Output
 
-```text
-Workload name: Windows Database
-Size in GB: 845
-Network efficiency rate (%): 98
-
---- WORKLOAD SUMMARY ---
-Workload   : Windows Database
-Size       : 845.00 GB (decimal)
-Bytes      : 845000000000 B
-MiB        : 805854.80 MiB
-GiB        : 786.97 GiB
-Megabits   : 6760000.00 Mbits
-Efficiency : 98.00%
-
-Scenario                         Rate (MB/s)   Estimated Time
-----------------------------------------------------------------
-Urban 4G (35 Mbps)                      4.29   02d 06h 44m 45s
-Home Fiber Upload (150 Mbps)           18.38   00d 12h 46m 26s
-Home Fiber Download (500 Mbps)         61.25   00d 03h 49m 56s
-Gigabit LAN (1,000 Mbps)              122.50   00d 01h 54m 58s
-Corporate 10GbE (10,000 Mbps)        1225.00   00d 00h 11m 30s
-```
+![Example Output](assets/terminal_screenshot.png)
 
 ## License
 
